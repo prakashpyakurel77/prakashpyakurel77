@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Prakash 👋
 
-<!--
-**prakashpyakurel77/prakashpyakurel77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building backend systems with Java and Spring Boot, backed by real-world security operations experience.
 
-Here are some ideas to get you started:
+I'm currently looking for Junior Backend/Java Developer roles, and also open to entry-level Security/Compliance/SOC Analyst positions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Background
+B.S. in Computer Programming and Information Systems — Farmingdale State College (expected 2026)
+Professional background in security operations, giving me a practical eye for reliability, access control, and system integrity in the software I build
+🛠️ Tech Stack
+
+Java Spring Boot Spring Security Maven SQL / H2 JavaScript HTML/CSS Git
+
+📌 Featured Project
+
+Student Task Tracker A full-stack task management web app built with Spring Boot, Spring Security, and H2 — senior capstone project built as part of a five-person team. I led database design and the task model, built REST endpoints, and wrote the frontend JS layer.
+
+📫 Let's Connect
+
+Open to backend developer roles, security-adjacent opportunities, and conversations about either. Feel free to reach out!
