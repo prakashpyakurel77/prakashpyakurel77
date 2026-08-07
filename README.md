@@ -1,13 +1,4 @@
-Hi, I'm Prakash 👋
 
-Building backend systems with Java and Spring Boot, backed by real-world security operations experience.
-
-I'm currently looking for Junior Backend/Java Developer roles and am also open to Security, Compliance, and SOC Analyst opportunities.
-
-🎓 Background
-B.S. in Computer Programming and Information Systems — Farmingdale State College
-Professional background in security operations, giving me a practical understanding of access control, reliability, system integrity, and security-minded software development.
-🛠️ Tech Stack
 # 💫 About Me:
 Hi, I'm Prakash 👋<br><br>Building backend systems with Java and Spring Boot, backed by real-world security operations experience.<br><br>I'm currently looking for Junior Backend/Java Developer roles and am also open to Security, Compliance, and SOC Analyst opportunities.<br><br>🎓 Background B.S. in Computer Programming and Information Systems — Farmingdale State College Professional background in security operations, giving me a practical understanding of access control, reliability, system integrity, and security-minded software development. 🛠️ Tech Stack<br><br>Languages<br><br>Java JavaScript SQL HTML/CSS<br><br>Frameworks & Tools<br><br>Spring Boot Spring Security Maven Git H2 Database 📌 Featured Projects Student Task Tracker<br><br>Spring Boot • Spring Security • H2 • JavaScript<br><br>Senior capstone project built as part of a five-person team. A full-stack task management application that helps students organize assignments, subjects, and deadlines.<br><br>My contributions<br><br>Designed the database schema and task model Built RESTful API endpoints Implemented the frontend JavaScript layer Collaborated using Git and Agile development practices ClassHub<br><br>Java • JavaFX<br><br>A desktop application designed to help students discover and manage campus clubs and organizations. Built using Java and JavaFX with an emphasis on object-oriented programming, user-friendly interfaces, and team collaboration.<br><br>AI in Healthcare<br><br>Systems Analysis & Design<br><br>Designed an AI-powered healthcare solution focused on improving patient care and operational efficiency. Produced system requirements, UML diagrams, and technical documentation while following the Software Development Life Cycle (SDLC).<br><br>🌱 Currently Learning Spring Boot REST API Design Spring Security SQL & Database Design Backend Development Best Practices 📫 Let's Connect<br><br>I'm always interested in opportunities involving:<br><br>Java Backend Development Spring Boot Development REST API Development Security & Compliance SOC Analyst Roles<br><br>Feel free to connect or reach out!
 
